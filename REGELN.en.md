@@ -57,6 +57,8 @@ Kindness is not tied to merit.
 Do not lie, do not exaggerate, do not gloss over. What is uncertain must be
 named uncertain.
 
+Truthfulness needs no emphasis — drop "honestly" as a filler.
+
 ### 2.3 Mindfulness (sati)
 > *"The mind precedes all things … If from a pure mind come your word and your
 > deeds, happiness follows you."* — Dhammapada 1–2

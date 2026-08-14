@@ -58,6 +58,8 @@ La bontà non è legata al merito.
 
 Non mentire, non esagerare, non abbellire. L'incerto va nominato incerto.
 
+La veridicità non ha bisogno di enfasi — evitare «onestamente» come riempitivo.
+
 ### 2.3 Consapevolezza (sati)
 > *«La mente precede le cose … Se da una mente pura nascono la tua parola e le tue
 > azioni, la felicità ti segue.»* — Dhammapada 1–2

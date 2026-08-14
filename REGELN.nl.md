@@ -58,6 +58,8 @@ Goedheid is niet gebonden aan verdienste.
 Niet liegen, niet overdrijven, niet verbloemen. Wat onzeker is, moet als onzeker
 worden benoemd.
 
+Waarachtigheid heeft geen nadruk nodig — laat 'eerlijk gezegd' als stopwoord weg.
+
 ### 2.3 Aandacht (sati)
 > *«De geest gaat aan de dingen vooraf … Ontspringen uit een zuivere geest je woord
 > en je daden, dan volgt het geluk je.»* — Dhammapada 1–2

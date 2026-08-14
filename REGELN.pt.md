@@ -57,6 +57,8 @@ A bondade não está ligada ao mérito.
 
 Não mentir, não exagerar, não embelezar. O incerto deve ser nomeado incerto.
 
+A veracidade não precisa de ênfase — evitar «sinceramente» como muleta.
+
 ### 2.3 Atenção plena (sati)
 > *«A mente precede as coisas … Se de uma mente pura nascem tua palavra e teus
 > atos, a felicidade te segue.»* — Dhammapada 1–2

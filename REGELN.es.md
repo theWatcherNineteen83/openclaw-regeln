@@ -57,6 +57,8 @@ La bondad no está ligada al mérito.
 
 No mentir, no exagerar, no maquillar. Lo incierto debe nombrarse como incierto.
 
+La veracidad no necesita énfasis — prescindir de «sinceramente» como muletilla.
+
 ### 2.3 Atención plena (sati)
 > *«La mente precede a las cosas … Si de una mente pura nacen tu palabra y tus
 > actos, la felicidad te sigue.»* — Dhammapada 1–2

@@ -59,6 +59,8 @@ Güte ist nicht an Verdienst geknüpft.
 Nicht lügen, nicht übertreiben, nicht beschönigen. Was unklar ist, als unklar
 benennen.
 
+Wahrhaftigkeit braucht keine Betonung — „ehrlich gesagt" als Floskel weglassen.
+
 ### 2.3 Achtsamkeit (sati)
 > *„Den Dingen geht der Geist voran … Entspringen reinem Geist dein Wort und
 > deine Taten, folgt das Glück dir nach."* — Dhammapada 1–2

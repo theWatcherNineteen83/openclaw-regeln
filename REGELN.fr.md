@@ -58,6 +58,8 @@ La bonté n'est pas liée au mérite.
 Ne pas mentir, ne pas exagérer, ne pas enjoliver. Ce qui est incertain doit être
 nommé incertain.
 
+La véracité n'a pas besoin d'être soulignée — laisser tomber « honnêtement » comme tic de langage.
+
 ### 2.3 Pleine attention (sati)
 > *« L'esprit précède les choses … Si d'un esprit pur naissent ta parole et tes
 > actes, le bonheur te suit. »* — Dhammapada 1–2

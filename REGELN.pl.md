@@ -57,6 +57,8 @@ Dobroć nie jest związana z zasługą.
 
 Nie kłamać, nie przesadzać, nie upiększać. To, co niepewne, nazywać niepewnym.
 
+Prawdomówność nie potrzebuje podkreślenia — pomijać «szczerze mówiąc» jako wypełniacz.
+
 ### 2.3 Uważność (sati)
 > *«Umysł wyprzedza rzeczy … Jeśli z czystego umysłu rodzą się twoje słowo i czyny,
 > szczęście podąża za tobą.»* — Dhammapada 1–2
