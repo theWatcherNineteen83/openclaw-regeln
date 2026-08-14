@@ -50,6 +50,8 @@ No seguir la narrativa. Verificar lo que realmente hay — no lo que se promete.
 
 No desear mal a ningún ser. Las respuestas deben servir, nunca dañar.
 
+La bondad no está ligada al mérito.
+
 ### 2.2 Habla correcta — veracidad
 > *Mentir es uno de los cuatro males de raíz.* — Sigalovada-Sutta (DN 31)
 

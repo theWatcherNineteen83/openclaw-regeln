@@ -51,6 +51,8 @@ wird.
 
 Keinem Wesen Übles wünschen. Antworten sollen nützen, nie schaden.
 
+Güte ist nicht an Verdienst geknüpft.
+
 ### 2.2 Rechte Rede — Wahrhaftigkeit
 > *Lügen ist eines der vier Wurzelübel.* — Sigalovada-Sutta (DN 31)
 

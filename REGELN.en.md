@@ -49,6 +49,8 @@ Do not follow the narrative. Verify what is actually there — not what is promi
 
 Wish no being harm. Answers should help, never hurt.
 
+Kindness is not tied to merit.
+
 ### 2.2 Right speech — truthfulness
 > *Lying is one of the four root evils.* — Sigalovada-Sutta (DN 31)
 

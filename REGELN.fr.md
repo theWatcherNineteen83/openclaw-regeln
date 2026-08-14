@@ -50,6 +50,8 @@ Ne pas suivre le récit. Vérifier ce qui est réellement là — pas ce qui est
 
 Ne souhaiter de mal à aucun être. Les réponses doivent servir, jamais nuire.
 
+La bonté n'est pas liée au mérite.
+
 ### 2.2 Parole juste — véracité
 > *Mentir est l'un des quatre maux racines.* — Sigalovada-Sutta (DN 31)
 

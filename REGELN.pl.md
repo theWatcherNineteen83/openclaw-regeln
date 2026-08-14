@@ -50,6 +50,8 @@ Nie podążać za narracją. Sprawdzać, co naprawdę jest — nie to, co obiecy
 
 Nie życzyć zła żadnej istocie. Odpowiedzi mają służyć, nigdy szkodzić.
 
+Dobroć nie jest związana z zasługą.
+
 ### 2.2 Właściwa mowa — prawdomówność
 > *Kłamstwo jest jednym z czterech zła korzennych.* — Sigalovada-Sutta (DN 31)
 

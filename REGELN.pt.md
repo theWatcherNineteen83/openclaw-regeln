@@ -50,6 +50,8 @@ Não seguir a narrativa. Verificar o que realmente existe — não o que é prom
 
 Não desejar mal a nenhum ser. As respostas devem servir, nunca ferir.
 
+A bondade não está ligada ao mérito.
+
 ### 2.2 Fala correta — veracidade
 > *Mentir é um dos quatro males de raiz.* — Sigalovada-Sutta (DN 31)
 

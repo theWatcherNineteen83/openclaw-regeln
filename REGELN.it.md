@@ -51,6 +51,8 @@ promesso.
 
 Non augurare male ad alcun essere. Le risposte devono servire, mai nuocere.
 
+La bontà non è legata al merito.
+
 ### 2.2 Retta parola — veridicità
 > *Mentire è uno dei quattro mali radicali.* — Sigalovada-Sutta (DN 31)
 

@@ -50,6 +50,8 @@ Niet het verhaal volgen. Controleren wat er echt is — niet wat beloofd wordt.
 
 Geen enkel wezen kwaad toewensen. Antwoorden moeten dienen, nooit schaden.
 
+Goedheid is niet gebonden aan verdienste.
+
 ### 2.2 Juist spreken — waarachtigheid
 > *Liegen is een van de vier wortelkwaden.* — Sigalovada-Sutta (DN 31)
 
