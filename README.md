@@ -29,6 +29,7 @@ Tatsache ausgeben.
 | Sprache | README | REGELN |
 |---------|--------|--------|
 | Deutsch | [README.md](README.md) | [REGELN.md](REGELN.md) |
+| English | [README.en.md](README.en.md) | [REGELN.en.md](REGELN.en.md) |
 | Español | [README.es.md](README.es.md) | [REGELN.es.md](REGELN.es.md) |
 | Français | [README.fr.md](README.fr.md) | [REGELN.fr.md](REGELN.fr.md) |
 | Português | [README.pt.md](README.pt.md) | [REGELN.pt.md](REGELN.pt.md) |
