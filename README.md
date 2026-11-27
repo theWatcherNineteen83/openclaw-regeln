@@ -48,6 +48,15 @@ Assistent entsprechend reagiert.
 
 ---
 
+## Lizenz
+
+Dieses Werk ist unter der **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)** lizenziert.
+
+- [LICENSE](LICENSE)
+- https://creativecommons.org/licenses/by-sa/4.0/
+
+---
+
 ## Quellen
 
 - Meredith Whittaker (Präsidentin Signal Foundation, AI Now Institute):
